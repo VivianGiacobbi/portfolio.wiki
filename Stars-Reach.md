@@ -11,7 +11,7 @@
 &emsp;
 
 <center>
-  <img src="https://i.imgur.com/orjcQFH.png" alt="Core Combat">
+  <img src="https://i.imgur.com/orjcQFH.png" alt="Core Combat" width=1000>
 </center>
 
 As technical designer, I led development on Stars Reach's core combat functionality, taking inspiration from fast-action arcade games of the 1980s and 1990s. Player characters can freely run, fly, and dodge to counter enemies, and are rewarded for skillful play. However, we also took care to balance for more casual players, with homing and AOE weapons to reward less precise playstyles. I also personally owned and created the powerups system (below), resource tables, and item collection to highlight and reward active gameplay.
@@ -26,11 +26,13 @@ https://github.com/VivianGiacobbi/portfolio/assets/57081585/aaf8578c-ba27-45d4-a
 
 &emsp;
 
+<center>
+  <img src="https://i.imgur.com/nkb8Zkk.png" alt="Boss Encounters" width=1000>
+</center>
+
 To fulfill Stars Reach's mission statement of "the most living world in gaming", I experimented with classic raid boss mechanics within our procedural creature generation. Not only do the enemy spawners act to sustain the ecology of a world by creating new inhabitants, they also fulfill that itch of challenging impossible odds. Players must discover them, fend off guarding sentries, and coordinate to hack outlying weak points that power their shields. I built these bosses with accessible data knobs and difficulty options like variable hack points and cloaking behavior so designers could quickly tune and test various iterations 
 
-<video height="800" autoplay muted>
-  <source src="https://github.com/VivianGiacobbi/portfolio/blob/82e45f665d7b8f759e0d21c76b62222c10c7673f/giacobbi_vid_spawners.mp4" type="video/mp4">
-</video> 
+https://github.com/VivianGiacobbi/portfolio/assets/57081585/0a799879-b952-4945-aa6d-ef938b91a5db
 
 &emsp;
 
