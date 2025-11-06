@@ -51,4 +51,4 @@ https://github.com/VivianGiacobbi/portfolio/assets/57081585/caf2ebe3-7d56-4a19-b
 ![Design Documentation](https://i.imgur.com/aTL1vkU.png)
 Although I worked in a technical position at Playable Worlds, I'm a trained designer and leveraged these skills when speccing out major system. I created this flow chart diagram to update and refine our game's core character controllers, tracking all transitions and available actions in our main game states.
 
-[![[Design Document](https://i.imgur.com/fjHJhLF.png)](https://github.com/VivianGiacobbi/portfolio/blob/5aa8218518b3b90f0593f90307d6319546edd687/giacobbi_diagram_movement.pdf)
+[![Design Document](https://i.imgur.com/fjHJhLF.png)](https://github.com/VivianGiacobbi/portfolio/blob/5aa8218518b3b90f0593f90307d6319546edd687/giacobbi_diagram_movement.pdf)
