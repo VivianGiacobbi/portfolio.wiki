@@ -1,4 +1,5 @@
 I'm the co-creator and lead programmer behind [JoJo's Balatro Fanworks](https://github.com/VivianGiacobbi/fanworks-balatro), a vanilla-like Balatro expansion mod based on JoJo's Bizarre Adventure and its thriving fan community.
+
 ![Fanworks](https://i.imgur.com/aWsskLr.png)
 
 &emsp;
