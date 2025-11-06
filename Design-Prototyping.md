@@ -29,7 +29,7 @@ https://github.com/VivianGiacobbi/portfolio/assets/57081585/1efbb9c5-371d-4a18-9
 
 Not all my prototypes are quick and dirty! This one uses Gamemaker Studio 1 to create a short-form narrative adventure using the visual style of classic Game Boy titles, which tells the tale of a young kid who stumbles upon a crash-landed alien robot and helps it to recover its missing parts. All systems here——player movement, dialogue, inventory——as well as the in-game art were created by me from the ground-up in three days.
 
-![Project Demo](https://github.com/VivianGiacobbi/portfolio/blob/9ea157fde83ea3654553d6a9ecff283cb47e2256/giacobbi_proto_gameboy.mp4)
+![Project Demo](https://github.com/VivianGiacobbi/portfolio/giacobbi_proto_gameboy.mp4)
 
 &emsp;
 
