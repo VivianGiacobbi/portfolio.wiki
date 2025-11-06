@@ -3,7 +3,9 @@ As technical designer at Playable Worlds, my primary role was to design, impleme
 &emsp;
 &emsp;
 &emsp;
-![Core Combat](https://i.imgur.com/orjcQFH.png)
+
+<img src="[image.jpg](https://i.imgur.com/orjcQFH.png)" alt="Core Combat">
+
 As technical designer, I led development on Stars Reach's core combat functionality, taking inspiration from fast-action arcade games of the 1980s and 1990s. Player characters can freely run, fly, and dodge to counter enemies, and are rewarded for skillful play. However, we also took care to balance for more casual players, with homing and AOE weapons to reward less precise playstyles. I also personally owned and created the powerups system (below), resource tables, and item collection to highlight and reward active gameplay.
 
 https://github.com/VivianGiacobbi/portfolio/assets/57081585/389beff2-fec2-4247-a975-a09356e8b4b1
