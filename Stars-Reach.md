@@ -1,4 +1,6 @@
-![Stars Reach Official Banner Art](https://i.imgur.com/CUXT4tb.jpeg)
+<center>
+  <img src="Stars Reach Official Banner Art](https://i.imgur.com/CUXT4tb.jpeg" width=800>
+</center>
 As technical designer at Playable Worlds, my primary role was to design, implement, iterate on, and document core features of the in-development simulation MMO [Stars Reach](https://starsreach.com/) using both Unity and our proprietary TypeScript engine. Working as a designer, a programmer, and a product owner on major features, I spent most of my days iterating on player-facing content and sticking to our core mission: finding fun!
 
 &emsp;
@@ -22,10 +24,6 @@ https://github.com/VivianGiacobbi/portfolio/assets/57081585/aaf8578c-ba27-45d4-a
 &emsp;
 
 &emsp;
-
-<center>
-  <img src="https://i.imgur.com/nkb8Zkk.png" alt="Boss Encounters">
-</center>
 
 To fulfill Stars Reach's mission statement of "the most living world in gaming", I experimented with classic raid boss mechanics within our procedural creature generation. Not only do the enemy spawners act to sustain the ecology of a world by creating new inhabitants, they also fulfill that itch of challenging impossible odds. Players must discover them, fend off guarding sentries, and coordinate to hack outlying weak points that power their shields. I built these bosses with accessible data knobs and difficulty options like variable hack points and cloaking behavior so designers could quickly tune and test various iterations 
 
