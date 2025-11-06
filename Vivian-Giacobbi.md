@@ -13,4 +13,4 @@ Hi, I'm Vivian! Technical designer and programmer with 6+ years of experience se
 # About Me
 I work out of Denver, Colorado. My primary experience lies with networked action games and single-player puzzle games. I'm a huge fan of The Legend of Zelda, RWBY, and weird technical videos about the N64 architecture.
 
-![Selfie image](https://i.imgur.com/aFNIY6o.png)
+</img src="https://i.imgur.com/aFNIY6o.png" height=400>
