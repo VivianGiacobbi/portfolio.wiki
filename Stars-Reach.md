@@ -1,6 +1,6 @@
 ![Stars Reach Official Banner Art](https://i.imgur.com/CUXT4tb.jpeg)
 As technical designer at Playable Worlds, my primary role was to design, implement, iterate on, and document core features of the in-development simulation MMO [Stars Reach](https://starsreach.com/) using both Unity and our proprietary TypeScript engine. Working as a designer, a programmer, and a product owner on major features, I spent most of my days iterating on player-facing content and sticking to our core mission: finding fun!
-  
+
 &emsp;
 
 &emsp;
@@ -15,8 +15,8 @@ As technical designer, I led development on Stars Reach's core combat functional
 
 https://github.com/VivianGiacobbi/portfolio/assets/57081585/389beff2-fec2-4247-a975-a09356e8b4b1
 
-https://github.com/VivianGiacobbi/portfolio/assets/57081585/aaf8578c-ba27-45d4-ad2a-f31c346caebd  
-  
+https://github.com/VivianGiacobbi/portfolio/assets/57081585/aaf8578c-ba27-45d4-ad2a-f31c346caebd
+
 &emsp;
 
 &emsp;
@@ -29,7 +29,7 @@ https://github.com/VivianGiacobbi/portfolio/assets/57081585/aaf8578c-ba27-45d4-a
 
 To fulfill Stars Reach's mission statement of "the most living world in gaming", I experimented with classic raid boss mechanics within our procedural creature generation. Not only do the enemy spawners act to sustain the ecology of a world by creating new inhabitants, they also fulfill that itch of challenging impossible odds. Players must discover them, fend off guarding sentries, and coordinate to hack outlying weak points that power their shields. I built these bosses with accessible data knobs and difficulty options like variable hack points and cloaking behavior so designers could quickly tune and test various iterations 
 
-https://github.com/VivianGiacobbi/portfolio/assets/57081585/0a799879-b952-4945-aa6d-ef938b91a5db  
+https://github.com/VivianGiacobbi/portfolio/assets/57081585/0a799879-b952-4945-aa6d-ef938b91a5db
 
 &emsp;
 
@@ -53,7 +53,7 @@ https://github.com/VivianGiacobbi/portfolio/assets/57081585/450e6cfe-34b8-44b2-b
 
 I also assisted in designing the crafting interface from its initial spec all the way to player-facing gameplay script. All materials that the player collects can be used in a crafting system to provide them stronger tools and collectables sustain them in combat.
 
-https://github.com/VivianGiacobbi/portfolio/assets/57081585/babd0fab-dac3-4066-b644-c15f908f484b  
+https://github.com/VivianGiacobbi/portfolio/assets/57081585/babd0fab-dac3-4066-b644-c15f908f484b
 
 &emsp;
 
@@ -64,11 +64,11 @@ https://github.com/VivianGiacobbi/portfolio/assets/57081585/babd0fab-dac3-4066-b
 <center>
   <img src="https://i.imgur.com/rbABUNg.png" alt="Dev Tooling">
 </center>
-  
+
 Below is in-engine developer tooling I created in order to debug enemy aggression. I wanted to provide other developers easy visibility on how enemies make combat choices, and this tool shows the player's position in an enemy's list of threats, as well as the distance and idle period remaining for a player to be completely dropped from enemy aggro.
 
-https://github.com/VivianGiacobbi/portfolio/assets/57081585/caf2ebe3-7d56-4a19-b140-2f51b69cd58c 
- 
+https://github.com/VivianGiacobbi/portfolio/assets/57081585/caf2ebe3-7d56-4a19-b140-2f51b69cd58c
+
 &emsp;
 
 &emsp;
