@@ -1,7 +1,8 @@
 <center>
   <img src="https://i.imgur.com/CUXT4tb.jpeg" width=800>
 </center>
-As technical designer at Playable Worlds, my primary role was to design, implement, iterate on, and document core features of the in-development simulation MMO [Stars Reach](https://starsreach.com/) using both Unity and our proprietary TypeScript engine. Working as a designer, a programmer, and a product owner on major features, I spent most of my days iterating on player-facing content and sticking to our core mission: finding fun!
+
+<p>As technical designer at Playable Worlds, my primary role was to design, implement, iterate on, and document core features of the in-development simulation MMO [Stars Reach](https://starsreach.com/) using both Unity and our proprietary TypeScript engine. Working as a designer, a programmer, and a product owner on major features, I spent most of my days iterating on player-facing content and sticking to our core mission: finding fun!</p>
 
 &emsp;
 
