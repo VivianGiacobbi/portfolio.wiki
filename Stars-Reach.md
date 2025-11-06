@@ -30,7 +30,7 @@ https://github.com/VivianGiacobbi/portfolio/assets/57081585/aaf8578c-ba27-45d4-a
 To fulfill Stars Reach's mission statement of "the most living world in gaming", I experimented with classic raid boss mechanics within our procedural creature generation. Not only do the enemy spawners act to sustain the ecology of a world by creating new inhabitants, they also fulfill that itch of challenging impossible odds. Players must discover them, fend off guarding sentries, and coordinate to hack outlying weak points that power their shields. I built these bosses with accessible data knobs and difficulty options like variable hack points and cloaking behavior so designers could quickly tune and test various iterations 
 
 <video height="800" autoplay muted>
-  <source src="https://github.com/VivianGiacobbi/portfolio/assets/57081585/0a799879-b952-4945-aa6d-ef938b91a5db" type="video/mp4">
+  <source src="https://github.com/VivianGiacobbi/portfolio/blob/82e45f665d7b8f759e0d21c76b62222c10c7673f/giacobbi_vid_spawners.mp4" type="video/mp4">
 </video> 
 
 &emsp;
