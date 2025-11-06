@@ -1,8 +1,8 @@
 ![Stars Reach Official Banner Art](https://i.imgur.com/CUXT4tb.jpeg)
 As technical designer at Playable Worlds, my primary role was to design, implement, iterate on, and document core features of the in-development simulation MMO [Stars Reach](https://starsreach.com/) using both Unity and our proprietary TypeScript engine. Working as a designer, a programmer, and a product owner on major features, I spent most of my days iterating on player-facing content and sticking to our core mission: finding fun!  
- 
-***
-
+&emsp;
+&emsp;
+&emsp;
 ![Core Combat](https://i.imgur.com/orjcQFH.png)
 As technical designer, I led development on Stars Reach's core combat functionality, taking inspiration from fast-action arcade games of the 1980s and 1990s. Player characters can freely run, fly, and dodge to counter enemies, and are rewarded for skillful play. However, we also took care to balance for more casual players, with homing and AOE weapons to reward less precise playstyles. I also personally owned and created the powerups system (below), resource tables, and item collection to highlight and reward active gameplay.
 
