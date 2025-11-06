@@ -1,1 +1,3 @@
-Welcome to the portfolio wiki!
+# Vivian Giacobbi's Portfolio
+
+Technical designer and programmer with 6+ years of experience seeking intermediate to senior level technical design position on action-oriented games. My previous work was on the cloud sandbox MMO created by [PlayableWorlds](https://www.playableworlds.com/)
