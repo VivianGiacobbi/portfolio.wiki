@@ -47,7 +47,7 @@ But not only that, I also contributed over 30 pieces of art myself. Here's a col
 
 The "Official" Balatro mod for the [Vinesauce](https://en.wikipedia.org/wiki/Vinesauce) streaming group. I work as a director, programmer, and technical artist!
 
-![Stand Effect](https://i.imgur.com/waHXM9Y.gif)
-![VHS Effect](https://i.imgur.com/75o16Vf.gif)
+![Stand Effect](https://github.com/VivianGiacobbi/portfolio/blob/main/stand_effect.gif)
+![VHS Effect](https://github.com/VivianGiacobbi/portfolio/blob/main/vhs_effect.gif)
 
 [![Embedded video link!](http://img.youtube.com/vi/a1SWmBu1vwI/0.jpg)](http://www.youtube.com/watch?v=a1SWmBu1vwI "[Vinesauce] Joel - Balatro: CardSauce 2.0 ( Part 1 )")
