@@ -27,9 +27,9 @@ As lead programmer, 95% of the code in this sprawling project is mine. I'd never
 
 https://github.com/user-attachments/assets/696d6b0d-4514-4bd1-8d38-568ff6bbb61b
 
-I even embedded an NES emulator using Lua code as a frontend, based on the work of Nico Abrams!
+I even embedded an NES emulator using Lua code as a frontend, based on the work of [Nico Abrams](https://github.com/nico-abram/LuaNES)!
 
-![Cabinet Man](https://github.com/VivianGiacobbi/portfolio/blob/main/cabinet_man_complete.mp4)
+https://github.com/user-attachments/assets/a4003235-8c2e-4b88-82f4-6f9edfcb89f4
 
 &emsp;
 
