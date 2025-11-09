@@ -27,6 +27,10 @@ As lead programmer, 95% of the code in this sprawling project is mine. I'd never
 
 https://github.com/user-attachments/assets/696d6b0d-4514-4bd1-8d38-568ff6bbb61b
 
+I even embedded an NES emulator using Lua code as a frontend, based on the work of Nico Abrams!
+
+![Cabinet Man](https://github.com/VivianGiacobbi/portfolio/blob/main/cabinet_man_complete.mp4)
+
 &emsp;
 
 ## Art and Collaboration
