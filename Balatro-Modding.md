@@ -5,7 +5,7 @@ The "Official" Balatro mod for the [Vinesauce](https://en.wikipedia.org/wiki/Vin
 
 ![Cardsauce additions](https://i.imgur.com/ntNGwQf.png)
 
-# Programming
+## Programming
 As part of the 2.0 update, I was tasked with underlying architecture and visuals to enable two new items types: VHS Tapes and Stands. I completely overhauled the project's code for greater stability, and developed custom shader effects to make the new additions pop and feel good to play.
 
 ![Stand Effect](https://github.com/VivianGiacobbi/portfolio/blob/main/stand_effect.gif)
