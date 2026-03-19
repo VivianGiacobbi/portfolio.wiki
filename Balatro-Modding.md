@@ -51,8 +51,6 @@ I even embedded an NES emulator using Lua code as a frontend, based on the work 
 
 https://github.com/user-attachments/assets/a4003235-8c2e-4b88-82f4-6f9edfcb89f4
 
-I've continued to provide post-launch updates for the mod, with a planned 1.1 content update well underway!
-
 &emsp;
 
 ## Art and Collaboration
