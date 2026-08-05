@@ -19,6 +19,6 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Resources/Crafting](Stars-Reach#Resources-Crafting)<br>
 &emsp;&ensp;&hairsp;[(2021)&thinsp;&hairsp;Transmechanism](Transmechanism)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Role](Transmechanism#My-Role)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Design Goals](Transmechanism#Design Goals)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Design Goals](Transmechanism#Design-Goals)<br>
 
 &thinsp;&hairsp;[Prototypes](Prototypes)<br><!-- PROTOTYPES -->
