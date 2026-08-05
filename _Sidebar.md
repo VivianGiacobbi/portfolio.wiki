@@ -13,10 +13,10 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Role](Balatro-Fanworks#My-Role)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Features](Balatro-Fanworks#Features)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Art](Balatro-Fanworks#Art)<br>
-&emsp;&emsp;&emsp;&ensp;&hairsp;[(2021-2024)&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Stars Reach](Stars-Reach)<br>
+&emsp;&ensp;&hairsp;[(2021-2024)&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;Stars Reach](Stars-Reach)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Roles](Stars-Reach#My-Role)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Features](Stars-Reach#Features)<br>
-&emsp;&emsp;&emsp;&ensp;&hairsp;[(2021)&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Transmechanism](Transmechanism)<br>
+&emsp;&ensp;&hairsp;[(2021)&emsp;&emsp;&emsp;&ensp;&nbsp;&nbsp;&thinsp;&hairsp;Transmechanism](Transmechanism)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Roles](Transmechanism#My-Role)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Features](Transmechanism#Features)<br>
 
