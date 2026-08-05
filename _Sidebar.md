@@ -1,6 +1,6 @@
-&emsp;&ensp;&thinsp;&hairsp;[Home](home)<br><!-- HOME -->
+&ensp;&thinsp;&hairsp;[Home](home)<br><!-- HOME -->
 
-&emsp;&ensp;&thinsp;&hairsp;Game Projects<br><!-- HOME -->
+&ensp;&thinsp;&hairsp;Game Projects<br><!-- HOME -->
 &emsp;&ensp;&hairsp;[(2026-present)&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;GameMaker 3D Project](GM-3D)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Role](GM-3D#My-Role)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Voxel Editor](GM-3D#Voxel-Editor)<br>
