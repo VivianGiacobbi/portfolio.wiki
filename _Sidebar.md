@@ -13,3 +13,8 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Role](Balatro-Fanworks#My-Role)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Features](Balatro-Fanworks#Features)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Art](Balatro-Fanworks#Art)<br>
+&emsp;&ensp;&hairsp;[(2021-2024)&emsp;&emsp;&nbsp;&nbsp;&thinsp;&hairsp;Stars Reach](Stars-Reach)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Roles](Stars-Reach#My-Role)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Features](Stars-Reach#Features)<br>
+
+&thinsp;&hairsp;[Prototypes](Prototypes)<br><!-- PROTOTYPES -->
