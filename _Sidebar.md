@@ -22,8 +22,8 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Design Goals](Transmechanism#Design-Goals)<br>
 
 &thinsp;&hairsp;[Prototypes](Prototypes)<br><!-- PROTOTYPES -->
-&emsp;&ensp;&hairsp;[Jetpack Flight](Prototypes#Jetpack-Flight)<br>
-&emsp;&ensp;&hairsp;[Resource Extraction](Prototypes#Resource-Extraction)<br>
-&emsp;&ensp;&hairsp;[Inventory](Prototypes#Inventory-Menu)<br>
-&emsp;&ensp;&hairsp;[Game Boy Adventure](Prototypes#Game-Boy)<br>
-&emsp;&ensp;&hairsp;[3D Tetris](Prototypes#3D-Tetris)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Jetpack Flight](Prototypes#Jetpack-Flight)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Resource Extraction](Prototypes#Resource-Extraction)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Inventory](Prototypes#Inventory-Menu)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Game Boy Adventure](Prototypes#Game-Boy)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[3D Tetris](Prototypes#3D-Tetris)<br>
