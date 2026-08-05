@@ -1,7 +1,7 @@
 &thinsp;&hairsp;[Home](home)<br><!-- HOME -->
 
 &thinsp;&hairsp;Game Projects<br><!-- PROJECTS SECTION -->
-&emsp;&ensp;&hairsp;[(2026-present)&emsp;&nbsp;&nbsp;&thinsp;&hairsp;GameMaker 3D Project](GM-3D)<br>
+&emsp;&ensp;&hairsp;[(2026-present)&emsp;&nbsp;&nbsp;&thinsp;&hairsp;GameMaker 3D](GM-3D)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Role](GM-3D#My-Role)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Voxel Editor](GM-3D#Voxel-Editor)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Perspective Gameplay](GM-3D#Perspective-Gameplay)<br>
