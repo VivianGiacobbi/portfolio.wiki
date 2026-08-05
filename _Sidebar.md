@@ -1,4 +1,4 @@
-&thinsp;&hairsp;[Home](home)<br><!-- HOME -->
+&thinsp;&hairsp;[About Me](home)<br><!-- ABOUT ME -->
 
 &thinsp;&hairsp;Game Projects<br><!-- PROJECTS SECTION -->
 &emsp;&ensp;&hairsp;[(2026-present)&thinsp;&hairsp;GameMaker 3D](GM-3D)<br>
@@ -22,3 +22,8 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Design Goals](Transmechanism#Design-Goals)<br>
 
 &thinsp;&hairsp;[Prototypes](Prototypes)<br><!-- PROTOTYPES -->
+&emsp;&ensp;&hairsp;[&thinsp;&hairsp;Jetpack Flight](Prototypes#Jetpack-Flight)<br>
+&emsp;&ensp;&hairsp;[&thinsp;&hairsp;Resource Extraction](Prototypes#Resource-Extraction)<br>
+&emsp;&ensp;&hairsp;[&thinsp;&hairsp;Inventory](Prototypes#Inventory-Menu)<br>
+&emsp;&ensp;&hairsp;[&thinsp;&hairsp;Game Boy Adventure](Prototypes#Game-Boy)<br>
+&emsp;&ensp;&hairsp;[&thinsp;&hairsp;3D Tetris](Prototypes#3D-Tetris)<br>
