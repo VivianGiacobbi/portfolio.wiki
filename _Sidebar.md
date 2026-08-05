@@ -11,13 +11,14 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Technical Features](Balatro-Cardsauce#2.0-Content)<br>
 &emsp;&ensp;&hairsp;[(2025)&thinsp;&hairsp;JoJo's Balatro Fanworks](Balatro-Fanworks)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Role](Balatro-Fanworks#My-Role)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Features](Balatro-Fanworks#Features)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Mod Features](Balatro-Fanworks#Mod-Features)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Art](Balatro-Fanworks#Art)<br>
-&emsp;&ensp;&hairsp;[(2021-2024)&&thinsp;&hairsp;Stars Reach](Stars-Reach)<br>
+&emsp;&ensp;&hairsp;[(2021-2024)&thinsp;&hairsp;Stars Reach](Stars-Reach)<br>
 &emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Roles](Stars-Reach#My-Role)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Features](Stars-Reach#Features)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Action Combat Gameplay](Stars-Reach#Action-Combat)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Resources/Crafting](Stars-Reach#Resources-Crafting)<br>
 &emsp;&ensp;&hairsp;[(2021)&thinsp;&hairsp;Transmechanism](Transmechanism)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Roles](Transmechanism#My-Role)<br>
-&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Features](Transmechanism#Features)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[My Role](Transmechanism#My-Role)<br>
+&emsp;&emsp;&emsp;&emsp;&emsp;&ensp;&nbsp;[Design Goals](Transmechanism#Design Goals)<br>
 
 &thinsp;&hairsp;[Prototypes](Prototypes)<br><!-- PROTOTYPES -->
